@@ -1,0 +1,6 @@
+{
+  "name": "Agenda de Contatos",
+  "description": "Aplicativo de agenda e gestão de contatos com busca, categorias, integração com WhatsApp, notas e exportação de dados.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
